@@ -9,5 +9,8 @@
 32 channels high gain + 60hz notch filter:
 [config_32_hg_60hz.json](https://github.com/user-attachments/files/19324968/config_32_hg_60hz.json)
 
+96 channels high gain + 60hz notch filter:
+C:\Users\maxr_science\Documents\Synapse_Recording\configs\cereport_96_hg.json
+
 
 
